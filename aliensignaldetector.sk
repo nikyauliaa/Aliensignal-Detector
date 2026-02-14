@@ -1,0 +1,41 @@
+#import "connectsattelitte"
+
+function coordinate(as latitude, as longitude):
+    os.connect(https://www.gps-coordinates.net/) as locate
+
+    locate -> search(latitude, longitude) as lokord
+    return lokord -> open file(datakoordinat.txt)
+
+    from data.locate -> output -> locate
+
+    turn True:
+
+
+
+
+namespace 9982120<typecheck = True; D = multidimentional -> (0 = True)
+   memory hide = os.check() -> then activing Multithermalencyption()
+          as memory hide:
+                activate os.skytemperature(coordinate = "your location")
+			if (os.skytemperature(coordinate = "your location") as flag is not False/515
+	
+	find = os.scrapedata("https://www.accuweather.com/en/world-weather")
+
+
+	find.statistic_data as <12029130> flag and calculate -> Important:
+                         connectsattelitte.(datainput(<12029130>))
+
+			 if <12029130> flag result != 0:
+                        	coordinate.(stringnomad // autodetect)
+                                  in -> coordinate(parsing(coordinate.(stringnomad // autodetect)
+))
+
+
+
+
+Return <Not 515> status -> frequency detected and (os.collect(namespace 9982120))      
+			
+<sk> -> archive or autofix (status = ACTIVATED)
+
+
+##program selesai
